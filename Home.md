@@ -24,6 +24,7 @@ Below are the initial docs that will allow you to test the onboard experiment.
 4. When prompted, click the `I accept the risk!` button
 5. On the resulting page, in the search field, type `xpinstall.signatures.required`
 6. Double click on the entry and it's value should change to false.
+7. Type `about:newtab` in the current tab's address bar and press enter.
 
 ## Install the Add-On
 
