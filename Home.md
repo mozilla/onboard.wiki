@@ -19,10 +19,11 @@ Below are the initial docs that will allow you to test the onboard experiment.
 * Click on `Done`
 * Make sure the new profile is highlighted
 * Click `Start Firefox Developer Edition`
-2. In the address bar type `about:config`
-3. If prompted, click the button stating that you will be a good boy/girl 😄 
-4. On the resulting page, in the search field, type `xpinstall.signatures.required`
-5. Double click on the entry and it's value should change to false.
+2. Close the firstrun tab
+3. In the address bar type `about:config`
+4. If prompted, click the button stating that you will be a good boy/girl 😄 
+5. On the resulting page, in the search field, type `xpinstall.signatures.required`
+6. Double click on the entry and it's value should change to false.
 
 ## Install the Add-On
 
