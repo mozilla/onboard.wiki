@@ -21,7 +21,7 @@ Below are the initial docs that will allow you to test the onboard experiment.
 * Click `Start Firefox Developer Edition`
 2. Close the firstrun tab
 3. In the address bar type `about:config`
-4. If prompted, click the button stating that you will be a good boy/girl 😄 
+4. When prompted, click the `I accept the risk!` button
 5. On the resulting page, in the search field, type `xpinstall.signatures.required`
 6. Double click on the entry and it's value should change to false.
 
