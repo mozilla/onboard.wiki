@@ -10,15 +10,15 @@ Below are the initial docs that will allow you to test the onboard experiment.
 ## Configure DevEdition
 
 1. Open up the Firefox DevEdition browser. You are going to want to do this from the terminal so
-1.1 First launch the Terminal app
-1.2 On the command line type `/Applications/FirefoxDeveloperEdition.app/Contents/MacOS/firefox --profileManager`
-1.3 This will launch the Profile Manager dialog window
-1.4 Click on `Create Profile`
-1.5 Click `Continue` on the following dialog
-1.6 Give the profile a name, something like `onboardTesting`
-1.7 Click on `Done`
-1.8 Make sure the new profile is highlighted
-1.9 Click `Start Firefox Developer Edition`
+* First launch the Terminal app
+* On the command line type `/Applications/FirefoxDeveloperEdition.app/Contents/MacOS/firefox --profileManager`
+* This will launch the Profile Manager dialog window
+* Click on `Create Profile`
+* Click `Continue` on the following dialog
+* Give the profile a name, something like `onboardTesting`
+* Click on `Done`
+* Make sure the new profile is highlighted
+* Click `Start Firefox Developer Edition`
 2. In the address bar type `about:config`
 3. If prompted, click the button stating that you will be a good boy/girl 😄 
 4. On the resulting page, in the search field, type `xpinstall.signatures.required`
