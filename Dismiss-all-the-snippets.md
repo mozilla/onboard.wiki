@@ -1,4 +1,4 @@
-Once you have completed all of the steps outlined in the getting started part of the docs, open up the browser. 
+Once you have [completed all of the steps](https://github.com/mozilla/onboard/wiki) outlined in the getting started part of the docs, open up the browser. 
 
 > All of the notifications are governed by two time intervals. Note that there is also an initial10 second(24 hour) delay upon first launch of the browser.
 
