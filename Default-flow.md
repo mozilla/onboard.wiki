@@ -5,7 +5,7 @@ Once you have [completed all of the steps](https://github.com/mozilla/onboard/wi
 > * The first is a display duration of 24 hours.
 > * The second is an interval of 24 hours between each notification.
 
-> For the purposes of testing, these timers are set to 10 seconds each. You can thank me later ;}
+> For the purposes of testing, these timers are set to 30 seconds each. You can thank me later ;}
 
 With the browser open, go ahead and open a new tab. Close the new tab, and open new tab again. You should now see the first notification shown at the bottom of the page:
 
