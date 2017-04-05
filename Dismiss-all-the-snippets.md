@@ -5,9 +5,9 @@ Once you have [completed all of the steps](https://github.com/mozilla/onboard/wi
 > * The first is a display duration of 24 hours.
 > * The second is an interval of 24 hours between each notification.
 
-> For the purposes of testing, these timers are set to 10 seconds each. You can thank me later ;}
+> For the purposes of testing, these timers are set to 30 seconds each. You can thank me later ;}
 
-After waiting for 10 seconds or more, open up a new tab. You should now see the first notification shown at the bottom of the page(if you do not see the notification, close the tab and reopen):
+After waiting for 30 seconds or more, open up a new tab. You should now see the first notification shown at the bottom of the page(if you do not see the notification, close the tab and reopen):
 
 ![](https://d3uepj124s5rcx.cloudfront.net/items/0e3L05022S2z0z1Z2x0d/Screen%20Shot%202017-04-03%20at%2016.40.07.png?v=6143d9aa)
 
@@ -23,13 +23,13 @@ Hovering over this icon should cause the icon to change, and a tooltip to be dis
 Clicking the icon should close the notification bar.
 
 Open a new tab and confirm that no notification is displayed anymore. Close this tab.
-Wait for 10+ seconds again, and open up a new tab. You should now be presented with the second of the notifications.
+Wait for 30+ seconds again, and open up a new tab. You should now be presented with the second of the notifications.
 
 ![](https://d3uepj124s5rcx.cloudfront.net/items/2F2q010w1C2b0q1o1o43/Screen%20Shot%202017-04-03%20at%2016.45.27.png?v=0ff6e14e)
 
 Continue to dismiss all notifications and confirming the above steps. Once you have dismissed the final snippet, close the tab displaying the notification, open a new tab, and confirm that there is no modification to the new tab page.
 
-Wait for another 20-30 seconds or so, open a new tab and confirm that there is still no modification.
+Wait for another 1 minute or so, open a new tab and confirm that there is still no modification.
 
 ## Found a bug?
 
