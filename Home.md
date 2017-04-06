@@ -4,7 +4,7 @@ Below are the initial docs that will allow you to test the onboard experiment.
 
 ## Get all the things
 
-1. [Download the XPI](https://github.com/mozilla/onboard/releases/tag/v1.0.0-beta2)
+1. [Download the XPI](https://github.com/mozilla/onboard/releases/tag/v1.0.0-beta3)
 2. Ensure that you have the latest version of [Firefox Developer Edition](https://www.mozilla.org/firefox/developer/) installed.
 
 ## Configure DevEdition
