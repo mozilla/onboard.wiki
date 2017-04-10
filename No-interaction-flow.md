@@ -16,7 +16,7 @@ Open up a new tab. You should now be presented with the second of the notificati
 
 ![](https://d3uepj124s5rcx.cloudfront.net/items/2F2q010w1C2b0q1o1o43/Screen%20Shot%202017-04-03%20at%2016.45.27.png?v=0ff6e14e)
 
-Continue to do this for all the notifications until you reach the last. After you have opened the tab, saw the last notification, and waited for ~1 minute, open a new tab. You should now again be presented with the first of the notifications.
+Continue to do this for all the notifications until you reach the final notification. After you have opened the last tab, saw the final notification, and waited for ~1 minute, open yet another new tab. You should now again be presented with the first of the notifications.
 
 Repeat the above process until you have again cycled over all 6 notifications. Wait for another minute or so, open a new tab and confirm that there is no modification.
 
