@@ -43,7 +43,7 @@ IEUser, Passw0rd!
 ## Installing Firefox Developer Edition
 
 Once the virtual machine has launched and you are logged into Windows, open up Internet Explorer and go to:
-[https://www.mozilla.org/en-US/firefox/developer/](https://www.mozilla.org/en-US/firefox/developer/)
+[https://www.mozilla.org/en-US/firefox/developer/](https://www.mozilla.org/en-US/firefox/developer/all/)
 
 Download, and install the above. Once you are done, you can move onto the steps for [installing the XPI, and configuring Firefox here](https://github.com/mozilla/onboard/wiki).
 
