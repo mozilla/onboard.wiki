@@ -1,11 +1,11 @@
 Once you have [completed all of the steps](https://github.com/mozilla/onboard/wiki) outlined in the getting started part of the docs, go ahead and launch the browser.
 
-> All of the notifications are governed by two time intervals. Note that there is also an initial10 second(24 hour) delay upon first launch of the browser.
+> All of the notifications are governed by two time intervals. Note that there is also an initial 2 minute(24 hour) delay upon first launch of the browser.
 
 > * The first is a display duration of 24 hours.
 > * The second is an interval of 24 hours between each notification.
 
-> For the purposes of testing, these timers are set to 30 seconds each. You can thank me later ;}
+> For the purposes of testing, these timers are set to 2 minutes each. You can thank me later ;}
 
 With the browser open, go ahead and open a new tab. Close the new tab, and open new tab again. You should now see the first notification shown at the bottom of the page:
 
